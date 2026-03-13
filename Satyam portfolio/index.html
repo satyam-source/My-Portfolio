@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satyam Sharma | Data Scientist &amp; AI Enthusiast</title>
+    <meta name="description"
+        content="Portfolio of Satyam Sharma — BCA student at BBD University Lucknow, specializing in Data Science &amp; AI. Skilled in Python, Java, SQL, and Machine Learning.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Satyam<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for Opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Satyam Sharma</span>
+                </h1>
+                <div class="hero-typewriter">
+                    <span class="typewriter-prefix">I'm a </span>
+                    <span class="typewriter-text" id="typewriter"></span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    A passionate BCA student at <strong>BBD University, Lucknow</strong> specializing in
+                    <strong>Data Science &amp; Artificial Intelligence</strong>.
+                    I transform raw data into meaningful insights and build intelligent solutions that make a
+                    difference.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                        </svg>
+                        View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        Get In Touch
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-ring"></div>
+                    <img src="profile.png" alt="Satyam Sharma — Data Scientist" class="hero-image">
+                </div>
+                <div class="floating-badge badge-python">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0C5.373 0 4.066.614 3.394 2.98c-.4 1.41-.254 3.066.132 4.52H7v1H2.5c-1.667 0-2.5 1.333-2.5 3s.833 3 2.5 3H4v-2.5C4 10.333 5.333 9 7 9h4c1.667 0 3-1.333 3-3V2.5C14 .833 13.167 0 12 0zM6.5 2a1 1 0 110 2 1 1 0 010-2z" />
+                        <path
+                            d="M12 24c6.627 0 7.934-.614 8.606-2.98.4-1.41.254-3.066-.132-4.52H17v-1h4.5c1.667 0 2.5-1.333 2.5-3s-.833-3-2.5-3H20v2.5c0 1.667-1.333 3-3 3h-4c-1.667 0-3 1.333-3 3v3.5c0 1.667.833 2.5 2 2.5zm5.5-2a1 1 0 110-2 1 1 0 010 2z" />
+                    </svg>
+                    Python
+                </div>
+                <div class="floating-badge badge-ai">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3" />
+                        <path
+                            d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+                    </svg>
+                    AI / ML
+                </div>
+                <div class="floating-badge badge-data">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="5" rx="9" ry="3" />
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                    </svg>
+                    SQL
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle">Get to know the person behind the code</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm <strong>Satyam Sharma</strong>, a BCA student at <span class="highlight">BBD University,
+                                Lucknow</span> with a deep passion for
+                            <span class="highlight">Data Science</span> and <span class="highlight">Artificial
+                                Intelligence</span>.
+                            I believe in the power of data to solve real-world problems and create meaningful impact.
+                        </p>
+                        <p>
+                            My journey in tech started with curiosity about how things work, which led me to explore
+                            programming languages and eventually fall in love with the world of data. I enjoy
+                            analyzing patterns, building predictive models, and creating visualizations that tell
+                            compelling stories.
+                        </p>
+                        <p>
+                            When I'm not coding, you'll find me exploring new AI research papers, participating
+                            in coding challenges, or learning about the latest trends in machine learning and
+                            data engineering.
+                        </p>
+                    </div>
+                    <div class="about-info-grid">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Name</span>
+                                <span class="info-value">Satyam Sharma</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                    <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Degree</span>
+                                <span class="info-value">BCA — Data Science &amp; AI</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Lucknow, Uttar Pradesh</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">University</span>
+                                <span class="info-value">BBD University, Lucknow</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="code-title">satyam_sharma.py</span>
+                        </div>
+                        <div class="code-body">
+                            <pre><code><span class="code-keyword">class</span> <span class="code-class">DataScientist</span>:
+    <span class="code-keyword">def</span> <span class="code-func">__init__</span>(<span class="code-param">self</span>):
+        <span class="code-param">self</span>.name = <span class="code-string">"Satyam Sharma"</span>
+        <span class="code-param">self</span>.role = <span class="code-string">"Data Scientist"</span>
+        <span class="code-param">self</span>.university = <span class="code-string">"BBD University, Lucknow"</span>
+        <span class="code-param">self</span>.languages = [
+            <span class="code-string">"Python"</span>, <span class="code-string">"Java"</span>,
+            <span class="code-string">"C"</span>, <span class="code-string">"SQL"</span>,
+            <span class="code-string">"JavaScript"</span>
+        ]
+        <span class="code-param">self</span>.passion = <span class="code-string">"AI &amp; ML"</span>
+
+    <span class="code-keyword">def</span> <span class="code-func">say_hello</span>(<span class="code-param">self</span>):
+        <span class="code-keyword">return</span> <span class="code-string">"Let's build the future with data!"</span></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="python">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 128 128">
+                            <linearGradient id="python-gradient" x1="50%" y1="0%" x2="50%" y2="100%">
+                                <stop offset="0%" style="stop-color:#5A9FD4" />
+                                <stop offset="100%" style="stop-color:#306998" />
+                            </linearGradient>
+                            <path fill="url(#python-gradient)"
+                                d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z" />
+                            <path fill="#ffd43b"
+                                d="M91.682 28.38H83.61v10.719c0 8.532-7.319 15.753-15.427 15.753H43.519c-6.736 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H56.239v-3.137h36.752c7.177 0 9.833-5.006 12.346-12.519 2.594-7.742 2.483-15.18 0-25.096-1.784-7.145-5.19-12.519-12.346-12.519h-1.309zM77.898 87.3c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-desc">Data Analysis, ML, Automation</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="java">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 128 128">
+                            <path fill="#EA2D2E"
+                                d="M47.617 98.12s-4.767 2.774 3.397 3.71c9.892 1.13 14.947.968 25.845-1.092 0 0 2.871 1.795 6.873 3.351-24.439 10.47-55.308-.607-36.115-5.969zm-2.988-13.665s-5.348 3.959 2.823 4.805c10.567 1.091 18.91 1.18 33.354-1.6 0 0 1.993 2.025 5.132 3.131-29.542 8.64-62.446.68-41.309-6.336z" />
+                            <path fill="#EA2D2E"
+                                d="M69.802 61.271c6.025 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.792 15.635-29.58 0 .001-42.731 10.67-22.324 34.187z" />
+                            <path fill="#EA2D2E"
+                                d="M102.123 108.229s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.094.171-4.451-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.953-3.487-32.013 6.85-13.743 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM49.912 70.294s-22.686 5.389-8.033 7.348c6.188.828 18.518.638 30.011-.326 9.39-.789 18.813-2.474 18.813-2.474s-3.308 1.419-5.704 3.053c-23.042 6.061-67.544 3.238-54.731-2.958 10.832-5.239 19.644-4.643 19.644-4.643zm40.697 22.747c23.421-12.167 12.591-23.86 5.032-22.285-1.848.385-2.677.72-2.677.72s.688-1.079 2-1.543c14.953-5.255 26.451 15.503-4.823 23.725 0-.002.359-.327.468-.617z" />
+                            <path fill="#EA2D2E"
+                                d="M76.491 1.587S89.459 14.563 64.188 33.188c-20.266 14.938-4.62 23.467-.004 33.207C51.398 55.395 41.7 46.07 48.684 37.47c10.238-12.612 38.642-18.73 27.807-35.883z" />
+                            <path fill="#EA2D2E"
+                                d="M52.214 126.021c22.476 1.437 57-.8 57.817-11.436 0 0-1.571 4.032-18.577 7.231-19.186 3.612-42.854 3.191-56.887.874 0 .001 2.875 2.381 17.647 3.331z" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Java</h3>
+                    <p class="skill-desc">OOP, DSA, Backend</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="75"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="c">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 128 128">
+                            <path fill="#659AD2"
+                                d="M115.4 30.7L67.1 2.9c-1.7-1-3.9-1.5-5.1-1.5-1.2 0-3.4.5-5.1 1.5L8.6 30.7c-3.2 1.8-5.1 5.3-5.1 9.1v55.4c0 3.8 1.9 7.3 5.1 9.1l48.3 27.8c1.7 1 3.9 1.5 5.1 1.5 1.2 0 3.4-.5 5.1-1.5l48.3-27.8c3.2-1.8 5.1-5.3 5.1-9.1V39.8c0-3.8-1.9-7.3-5.1-9.1zM62 110.6c-26.5 0-48-21.5-48-48s21.5-48 48-48c17.5 0 33.4 9.5 41.8 24.8l-24 13.9c-4.1-7.7-12.2-12.7-17.8-12.7-13.3 0-24 10.7-24 24s10.7 24 24 24c5.6 0 13.7-5 17.8-12.7l24 13.9c-8.4 15.3-24.3 24.8-41.8 24.8z" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">C</h3>
+                    <p class="skill-desc">Systems Programming, Logic</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="70"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="sql">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="1.5">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">SQL</h3>
+                    <p class="skill-desc">Database Design, Queries, Analytics</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="javascript">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 128 128">
+                            <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z" />
+                            <path fill="#323330"
+                                d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.21 58.943h-11.57c0 11.046-.048 22.018-.048 33.076 0 6.956.384 13.323-1.263 15.291-2.426 3.463-8.652 3.037-11.478 2.356-2.965-1.416-4.449-3.543-6.086-6.57l-9.592 5.831c1.583 3.405 3.988 6.272 6.819 8.108 4.302 2.748 10.086 3.617 16.16 2.474 8.327-1.747 13.053-6.735 14.39-14.944.416-2.469.346-5.115.346-7.898V58.943z" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <p class="skill-desc">Web Development, Interactive UIs</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="70"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="ml">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="3" />
+                            <path
+                                d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+                            <circle cx="12" cy="12" r="10" stroke-dasharray="4 2" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Machine Learning</h3>
+                    <p class="skill-desc">Model Building, Predictions</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="65"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="pandas">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="#e10098" stroke-width="1.5">
+                            <rect x="3" y="3" width="7" height="7" rx="1" />
+                            <rect x="14" y="3" width="7" height="7" rx="1" />
+                            <rect x="3" y="14" width="7" height="7" rx="1" />
+                            <rect x="14" y="14" width="7" height="7" rx="1" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Pandas / NumPy</h3>
+                    <p class="skill-desc">Data Manipulation &amp; Analysis</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="75"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="viz">
+                    <div class="skill-icon-wrapper">
+                        <div class="skill-glow"></div>
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="1.5">
+                            <path d="M18 20V10" />
+                            <path d="M12 20V4" />
+                            <path d="M6 20v-6" />
+                            <rect x="2" y="2" width="20" height="20" rx="2" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Data Visualization</h3>
+                    <p class="skill-desc">Matplotlib, Seaborn, Charts</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-level="70"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;projects&gt;</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Showcasing my work in Data Science &amp; Development</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-image-wrapper">
+                        <img src="project-result-analysis.png" alt="Student Result Analysis Dashboard"
+                            class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/satyam-source" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" title="View on GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                        <polyline points="15 3 21 3 21 9" />
+                                        <line x1="10" y1="14" x2="21" y2="3" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-badge">🏆 Featured Project</div>
+                        <h3 class="project-title">Student Result Analysis</h3>
+                        <p class="project-description">
+                            A comprehensive data analysis project that processes and visualizes student academic
+                            performance.
+                            Built interactive dashboards to track pass rates, grade distributions, and identify
+                            performance trends
+                            across subjects and semesters using Python and data visualization libraries.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Matplotlib</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Visualization</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card coming-soon-card">
+                    <div class="project-content">
+                        <div class="project-icon-header">
+                            <div class="project-icon" style="background: rgba(168,85,247,0.1); color: #a855f7;">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                            </div>
+                            <div class="project-badge" style="margin:0;">🚀 Coming Soon</div>
+                        </div>
+                        <h3 class="project-title">New Project</h3>
+                        <p class="project-description">
+                            An exciting new data science project is currently in development.
+                            Stay tuned for updates — something amazing is coming soon!
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">AI / ML</span>
+                            <span class="tag">In Progress</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;education&gt;</span>
+                <h2 class="section-title">Education &amp; <span class="gradient-text">Certifications</span></h2>
+                <p class="section-subtitle">Academic journey, qualifications &amp; certifications</p>
+            </div>
+            <div class="timeline">
+
+                <!-- BCA -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot current"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge">Currently Pursuing</div>
+                        <h3 class="timeline-title">Bachelor of Computer Applications (BCA)</h3>
+                        <p class="timeline-subtitle">Data Science &amp; Artificial Intelligence — BBD University,
+                            Lucknow</p>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                2024 — Present &nbsp;|&nbsp; Expected Graduation: 2027
+                            </span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Core courses in Data Structures, Algorithms, DBMS</li>
+                            <li>Specialized in Machine Learning &amp; Data Analytics</li>
+                            <li>Hands-on projects in Python &amp; SQL</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 12th -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <h3 class="timeline-title">Higher Secondary Education (12th)</h3>
+                        <p class="timeline-subtitle">Science Stream — LPM Public School</p>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                Completed 2023
+                            </span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Foundation in Mathematics &amp; Computer Science</li>
+                            <li>Developed strong analytical and problem-solving skills</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 10th -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <h3 class="timeline-title">Secondary Education (10th)</h3>
+                        <p class="timeline-subtitle">General Studies — LPM Public School</p>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                Completed 2021
+                            </span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Strong academic foundation</li>
+                            <li>Discovered passion for technology and computing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- NASSCOM Certification -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"
+                            style="border-color:#f59e0b;background:#f59e0b;box-shadow:0 0 20px rgba(245,158,11,0.4);">
+                        </div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-badge"
+                            style="background:rgba(245,158,11,0.1);border-color:rgba(245,158,11,0.2);color:#f59e0b;">🏅
+                            Certification</div>
+                        <h3 class="timeline-title">Digital Application Fundamentals (STEM)</h3>
+                        <p class="timeline-subtitle" style="color:#f59e0b;">NASSCOM — National Association of Software
+                            &amp; Service Companies</p>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                    <line x1="16" y1="2" x2="16" y2="6" />
+                                    <line x1="8" y1="2" x2="8" y2="6" />
+                                    <line x1="3" y1="10" x2="21" y2="10" />
+                                </svg>
+                                Certified
+                            </span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Industry-recognized digital skills certification</li>
+                            <li>Covered foundational digital &amp; STEM competencies</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Have a question or want to work together? Let's connect!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Let's Talk</h3>
+                    <p class="contact-text">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your
+                        vision.
+                        Feel free to reach out through any of the channels below.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:satyams6284@gmail.com" class="contact-method">
+                            <div class="contact-method-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-method-label">Email</span>
+                                <span class="contact-method-value">satyams6284@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+91752587843" class="contact-method">
+                            <div class="contact-method-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-method-label">Phone</span>
+                                <span class="contact-method-value">+91 752587843</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-method-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-method-label">Location</span>
+                                <span class="contact-method-value">Lucknow, Uttar Pradesh</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/satyam-source" target="_blank" rel="noopener noreferrer"
+                            class="social-link" title="GitHub" id="github-link">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="http://www.linkedin.com/in/satyam-sharma-408643395" target="_blank"
+                            rel="noopener noreferrer" class="social-link" title="LinkedIn" id="linkedin-link">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="form-name" class="form-input" placeholder=" " required>
+                            <label for="form-name" class="form-label">Your Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" class="form-input" placeholder=" " required>
+                            <label for="form-email" class="form-label">Your Email</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="form-subject" class="form-input" placeholder=" " required>
+                            <label for="form-subject" class="form-label">Subject</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-message" class="form-input form-textarea" placeholder=" " required
+                                rows="4"></textarea>
+                            <label for="form-message" class="form-label">Your Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 12a9 9 0 11-6.219-8.56" />
+                                </svg>
+                            </span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-bracket">&lt;</span>Satyam<span class="logo-bracket">/&gt;</span>
+                    </a>
+                    <p class="footer-tagline">Building the future with data, one insight at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Satyam Sharma. Crafted with ❤️ and lots of ☕ | Lucknow, India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
